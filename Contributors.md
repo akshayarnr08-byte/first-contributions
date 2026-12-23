@@ -10306,3 +10306,4 @@ Learning to open source
 - {DIVAHAR P}[https://github.com/Divahar2507] - i started my first journey at 23/12/2026
 - [Sakshi Sidana](https://github.com/sakshisidana57-commits)
 - {Mehak toor}[https://github.com/Mehakame] - i started my first journey at 23/12/2026
+- [Akshaya R](https://github.com/akshayarnr08-byte) - My first open-source contribution!
